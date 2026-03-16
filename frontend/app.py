@@ -3,7 +3,7 @@ import requests
 import pandas as pd
 import plotly.express as px
 
-API = "http://127.0.0.1:8000"
+API = "https://prep-tracker-33jj.onrender.com"
 
 st.markdown("""
 <style>

@@ -6,6 +6,10 @@ app = FastAPI()
 
 Base.metadata.create_all(bind=engine)
 
+@app.get("/")
+def home():
+    return {"message": "Prep Tracker API is running"}
+
 @app.post("/log")
 def add_log(data: dict):
 
